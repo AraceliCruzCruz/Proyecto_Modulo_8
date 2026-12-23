@@ -16,7 +16,7 @@ Este repositorio alberga el código y los datos utilizados para desarrollar el a
 Para el desarrollo de este proyecto se utilizaron herramientas de IA generativa como apoyo en actividades de programación, depuración y análisis. Las decisiones metodológicas, validación de resultados e interpretación son responsabilidad del equipo.  
 
 ## Estructura del Repositorio
-* `/datos/`: Contiene el dataset principal (`datos_sismos_2015_2026.csv`) y los *shapefiles* de las placas tectónicas.
+* `/datos/`: Contiene el dataset principal (`datos_sismos_2015_2026.csv`) y los *shapefiles* de las placas tectónicas. 
 * `/.github/workflows/`: Archivo de configuración YAML que orquesta el servidor de Ubuntu y el despliegue automático.
 * `flexdashboard_analisis_sismos.Rmd`: Código fuente principal que renderiza el visualizador.
 * `reporte_analisis_sismos.html` : Reporte del análisis en formato HTML 
