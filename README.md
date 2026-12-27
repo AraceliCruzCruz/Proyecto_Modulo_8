@@ -1,6 +1,6 @@
 # Proyecto Módulo 8: Análisis Espacial y Agrupamiento de la Sismicidad de Alto Impacto en México (Magnitud>=5) 🌍📊
 
-**El Dashboard interactivo lo puedes encontrar aquí:** [Dashboard de Análisis de Sismos](https://coste09.github.io/Proyecto_Modulo_8_TEST/)
+**El Dashboard interactivo lo puedes encontrar aquí:** [Dashboard de Análisis de Sismos](https://aracelicruzcruz.github.io/Proyecto_Modulo_8/)
 
 ## Descripción del Proyecto
 Este repositorio contiene el código y los datos utilizados para desarrollar el análisis y un visualizador interactivo de actividad sísmica y su relación con las placas tectónicas en México. 
