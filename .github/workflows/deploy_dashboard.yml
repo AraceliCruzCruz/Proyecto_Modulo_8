@@ -1,6 +1,6 @@
 name: Deploy Dashboard to GitHub Pages
 
-# Esto indica que la acción se ejecutará cada vez que haya código nuevo en main
+# Esto indica que la acción se ejecutará cada vez que haya código nuevo en main 
 on:
   push:
     branches:
