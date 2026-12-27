@@ -3,7 +3,7 @@
 **El Dashboard interactivo lo puedes encontrar aquí:** [Dashboard de Análisis de Sismos](https://coste09.github.io/Proyecto_Modulo_8_TEST/)
 
 ## Descripción del Proyecto
-Este repositorio alberga el código y los datos utilizados para desarrollar el análisis y un visualizador interactivo de actividad sísmica y su relación con las placas tectónicas en México. 
+Este repositorio contiene el código y los datos utilizados para desarrollar el análisis y un visualizador interactivo de actividad sísmica y su relación con las placas tectónicas en México. 
 
 ## Tecnologías Utilizadas
 * **Lenguaje:** R
